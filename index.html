@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avatares IA · Carlos, Diana y Roberto</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Modal: solicitud de API Key -->
+  <div id="keyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="keyTitle">
+    <form id="keyForm" class="modal-card">
+      <h2 id="keyTitle">Conecta tu API de Google AI Studio</h2>
+      <p>Pega la API Key que generaste en
+        <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">aistudio.google.com/app/apikey</a>.
+        La clave solo se guarda en este navegador.</p>
+      <label for="apiKeyInput">API Key</label>
+      <input id="apiKeyInput" type="password" placeholder="AIza..." autocomplete="off" required aria-describedby="keyError">
+      <label class="check">
+        <input id="rememberKey" type="checkbox"> Recordar en este navegador
+      </label>
+      <p id="keyError" class="error" role="alert" hidden></p>
+      <button type="submit" id="keySubmit">Validar y continuar</button>
+    </form>
+  </div>
+
+  <div class="app" id="app">
+    <!-- Barra lateral: avatares -->
+    <aside class="sidebar">
+      <h1>Avatares IA</h1>
+      <nav id="avatarList" class="avatar-list" aria-label="Avatares"></nav>
+
+      <div class="settings">
+        <label for="modelSelect">Modelo</label>
+        <select id="modelSelect"></select>
+        <button id="changeKey" class="link-btn" type="button">Cambiar API Key</button>
+      </div>
+    </aside>
+
+    <!-- Chat -->
+    <main class="chat">
+      <header class="chat-header">
+        <div id="chatAvatar" class="avatar-img"></div>
+        <div>
+          <h2 id="chatName"></h2>
+          <p id="chatRole"></p>
+        </div>
+        <button id="clearChat" class="ghost" type="button">Limpiar conversación</button>
+      </header>
+
+      <div id="messages" class="messages" role="log" aria-live="polite" aria-label="Conversación"></div>
+
+      <form id="chatForm" class="composer">
+        <label for="userInput" id="userInputLabel" class="sr-only">Mensaje</label>
+        <textarea id="userInput" rows="1" placeholder="Escribe tu mensaje…" required></textarea>
+        <button type="submit" id="sendBtn">Enviar</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

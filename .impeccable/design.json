@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T22:30:00Z",
+  "title": "Design System: Avatares IA",
+  "extensions": {
+    "colorMeta": {
+      "azul-carlos": {
+        "role": "primary",
+        "displayName": "Azul Carlos",
+        "canonical": "#2f62e8",
+        "tonalRamp": [
+          "#0d1c4d",
+          "#17307f",
+          "#2552c9",
+          "#2f62e8",
+          "#5f87ef",
+          "#91aef5",
+          "#c3d3fa",
+          "#ebf0fe"
+        ]
+      },
+      "rosa-diana": {
+        "role": "secondary",
+        "displayName": "Rosa Diana",
+        "canonical": "#d94f8a",
+        "tonalRamp": [
+          "#4a1028",
+          "#7a1c44",
+          "#ad2e65",
+          "#d94f8a",
+          "#e47ba8",
+          "#eda6c4",
+          "#f6d0e0",
+          "#fcf0f5"
+        ]
+      },
+      "verde-roberto": {
+        "role": "secondary",
+        "displayName": "Verde Roberto",
+        "canonical": "#1f8a6c",
+        "tonalRamp": [
+          "#082a20",
+          "#0f4a3a",
+          "#176b53",
+          "#1f8a6c",
+          "#4aa98d",
+          "#80c6b1",
+          "#b8e1d4",
+          "#e8f6f1"
+        ]
+      },
+      "tinta-pizarra": {
+        "role": "neutral",
+        "displayName": "Tinta Pizarra",
+        "canonical": "#1d2330",
+        "tonalRamp": [
+          "#0b0e14",
+          "#1d2330",
+          "#353d4d",
+          "#4f586a",
+          "#6b7385",
+          "#959cab",
+          "#c3c8d1",
+          "#eceef2"
+        ]
+      },
+      "gris-murmullo": {
+        "role": "neutral",
+        "displayName": "Gris Murmullo",
+        "canonical": "#646c7e",
+        "tonalRamp": [
+          "#20242c",
+          "#353a45",
+          "#4c5262",
+          "#646c7e",
+          "#868d9c",
+          "#a9aebb",
+          "#cdd0d8",
+          "#eeeff2"
+        ]
+      },
+      "linea-suave": {
+        "role": "neutral",
+        "displayName": "Línea Suave",
+        "canonical": "#e2e5ea",
+        "tonalRamp": [
+          "#3d424b",
+          "#5b616c",
+          "#7d838f",
+          "#a1a7b1",
+          "#c2c7cf",
+          "#e2e5ea",
+          "#eef0f3",
+          "#f8f9fa"
+        ]
+      },
+      "niebla-de-oficina": {
+        "role": "neutral",
+        "displayName": "Niebla de Oficina",
+        "canonical": "#f4f5f7",
+        "tonalRamp": [
+          "#3f4246",
+          "#5f6368",
+          "#80848b",
+          "#a3a7ad",
+          "#c6c9ce",
+          "#e3e5e9",
+          "#f4f5f7",
+          "#fbfbfc"
+        ]
+      },
+      "papel-blanco": {
+        "role": "neutral",
+        "displayName": "Papel Blanco",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#404040",
+          "#606060",
+          "#808080",
+          "#a0a0a0",
+          "#c0c0c0",
+          "#e0e0e0",
+          "#f5f5f5",
+          "#ffffff"
+        ]
+      },
+      "error-fondo": {
+        "role": "neutral",
+        "displayName": "Error (fondo)",
+        "canonical": "#fdecec"
+      },
+      "error-texto": {
+        "role": "neutral",
+        "displayName": "Error (texto)",
+        "canonical": "#a12121"
+      },
+      "codigo-claro": {
+        "role": "neutral",
+        "displayName": "Código claro",
+        "canonical": "#e8eaf0"
+      },
+      "azul-carlos-hondo": {
+        "role": "primary",
+        "displayName": "Azul Carlos Hondo",
+        "canonical": "#2552c9"
+      },
+      "borde-control": {
+        "role": "neutral",
+        "displayName": "Borde de Control",
+        "canonical": "#8a91a0"
+      },
+      "velo": {
+        "role": "neutral",
+        "displayName": "Velo",
+        "canonical": "rgba(20, 24, 35, .55)"
+      },
+      "codigo-en-linea": {
+        "role": "neutral",
+        "displayName": "Código en línea",
+        "canonical": "rgba(29, 35, 48, .07)"
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Título del modal de API Key."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Nombre del avatar en la cabecera y marca en la barra lateral."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto de las burbujas de chat."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Roles, etiquetas de ajustes, ayudas y errores."
+      }
+    },
+    "shadows": [
+      {
+        "name": "modal",
+        "value": "0 20px 50px rgba(0,0,0,.25)",
+        "purpose": "Solo la tarjeta del modal de API Key, sobre el velo rgba(20,24,35,.55)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "typing-blink",
+        "value": "blink 1.2s infinite, delays 0 / .2s / .4s",
+        "purpose": "Indicador de tres puntos mientras el avatar responde."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "1000px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acción principal: Enviar y Validar y continuar.",
+      "html": "<button class=\"ds-btn-primary\">Enviar</button>",
+      "css": ".ds-btn-primary { font: inherit; background: var(--accent, #2f62e8); color: #fff; border: 0; border-radius: 8px; padding: 9px 18px; cursor: pointer; } .ds-btn-primary:hover { background: #2552c9; } .ds-btn-primary:focus-visible { outline: 2px solid #2f62e8; outline-offset: 2px; } .ds-btn-primary:disabled { opacity: .5; cursor: not-allowed; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Acción secundaria en cabecera: Limpiar conversación.",
+      "html": "<button class=\"ds-btn-ghost\">Limpiar conversación</button>",
+      "css": ".ds-btn-ghost { font: inherit; background: none; border: 1px solid var(--control-border, #8a91a0); border-radius: 8px; padding: 8px 14px; color: var(--text, #1d2330); cursor: pointer; } .ds-btn-ghost:hover { background: var(--bg, #f4f5f7); } .ds-btn-ghost:focus-visible { outline: 2px solid #2f62e8; outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Campos de texto, contraseña y select.",
+      "html": "<input class=\"ds-input\" type=\"password\" placeholder=\"AIza...\">",
+      "css": ".ds-input { font: inherit; padding: 8px 10px; border: 1px solid var(--control-border, #8a91a0); border-radius: 8px; background: #fff; color: var(--text, #1d2330); } .ds-input:focus-visible { outline: 2px solid #2f62e8; outline-offset: 1px; }"
+    },
+    {
+      "name": "Avatar List Item",
+      "kind": "nav",
+      "refersTo": "avatar-item",
+      "description": "Fila de la barra lateral; el activo lleva borde del color del avatar.",
+      "html": "<div style=\"display:flex;flex-direction:column;gap:6px;width:220px\"><button class=\"ds-avatar-btn ds-active\" style=\"--color:#3b6ef5\"><span class=\"ds-avatar-img\"></span><span><strong>Carlos</strong><small>Asesor de tecnología</small></span></button><button class=\"ds-avatar-btn\" style=\"--color:#d94f8a\"><span class=\"ds-avatar-img\"></span><span><strong>Diana</strong><small>Especialista en marketing</small></span></button><button class=\"ds-avatar-btn\" style=\"--color:#1f8a6c\"><span class=\"ds-avatar-img\"></span><span><strong>Roberto</strong><small>Analista financiero</small></span></button></div>",
+      "css": ".ds-avatar-btn { font: inherit; display: flex; align-items: center; gap: 10px; padding: 10px; border: 1px solid transparent; border-radius: 12px; background: none; text-align: left; color: #1d2330; cursor: pointer; } .ds-avatar-btn:hover { background: #f4f5f7; } .ds-avatar-btn.ds-active { background: #f4f5f7; border-color: var(--color); } .ds-avatar-btn:focus-visible { outline: 2px solid #2f62e8; outline-offset: 2px; } .ds-avatar-btn strong { display: block; } .ds-avatar-btn small { color: #646c7e; } .ds-avatar-img { width: 44px; height: 44px; flex: none; border-radius: 50%; background: var(--color); }"
+    },
+    {
+      "name": "Message Bubbles",
+      "kind": "custom",
+      "refersTo": "bubble-user",
+      "description": "Burbuja del usuario (azul) y del modelo (blanca con filete del avatar).",
+      "html": "<div class=\"ds-thread\" style=\"--color:#d94f8a\"><div class=\"ds-msg ds-user\">¿Qué campaña harías para un lanzamiento?</div><div class=\"ds-msg ds-model\">Te propongo <strong>tres ideas</strong> según tu público objetivo…</div><div class=\"ds-msg ds-model ds-typing\"><span class=\"ds-dot\"></span><span class=\"ds-dot\"></span><span class=\"ds-dot\"></span></div></div>",
+      "css": ".ds-thread { display: flex; flex-direction: column; gap: 12px; padding: 20px; background: #f4f5f7; width: 420px; } .ds-msg { max-width: 75%; padding: 10px 14px; border-radius: 12px; line-height: 1.5; color: #1d2330; } .ds-user { align-self: flex-end; background: #2f62e8; color: #fff; border-bottom-right-radius: 4px; } .ds-model { align-self: flex-start; background: #fff; border: 1px solid #e2e5ea; border-left: 3px solid var(--color); border-bottom-left-radius: 4px; } .ds-typing .ds-dot { display: inline-block; width: 6px; height: 6px; margin: 0 2px; border-radius: 50%; background: #646c7e; animation: ds-blink 1.2s infinite; } .ds-typing .ds-dot:nth-child(2) { animation-delay: .2s; } .ds-typing .ds-dot:nth-child(3) { animation-delay: .4s; } @keyframes ds-blink { 0%, 80%, 100% { opacity: .2; } 40% { opacity: 1; } } @media (prefers-reduced-motion: reduce) { .ds-typing .ds-dot { animation: none; opacity: .6; } }"
+    },
+    {
+      "name": "API Key Modal",
+      "kind": "card",
+      "refersTo": "modal-card",
+      "description": "Única superficie elevada del sistema.",
+      "html": "<div class=\"ds-modal-card\"><h2>Conecta tu API de Google AI Studio</h2><p>La clave solo se guarda en este navegador.</p><button class=\"ds-modal-btn\">Validar y continuar</button></div>",
+      "css": ".ds-modal-card { background: #fff; border-radius: 16px; padding: 28px; max-width: 440px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 20px 50px rgba(0,0,0,.25); color: #1d2330; } .ds-modal-card h2 { margin: 0; font-size: 1.2rem; } .ds-modal-card p { margin: 0 0 6px; color: #646c7e; font-size: .9rem; line-height: 1.5; } .ds-modal-btn { font: inherit; background: #2f62e8; color: #fff; border: 0; border-radius: 8px; padding: 9px 18px; cursor: pointer; } .ds-modal-btn:focus-visible { outline: 2px solid #2f62e8; outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "La Sala de Chat Amable",
+    "overview": "Avatares IA debe sentirse como una app de mensajería que cualquiera ya sabe usar, pero con tres especialistas al otro lado. La estructura es la de siempre: lista de contactos a la izquierda, conversación a la derecha y el campo de escritura abajo. Nadie debería tener que aprender la interfaz antes de hacer su primera pregunta. La cercanía viene de las superficies blancas y suaves, de las esquinas redondeadas y de los tres retratos ilustrados. No viene del adorno.\n\nLa densidad es media y tranquila. Hay un solo fondo gris muy claro, paneles blancos separados por líneas finas y nada de sombras, salvo en el modal de la API Key. El color tiene dos trabajos: el azul marca la acción principal y la voz del usuario, y el color de cada avatar dice con quién estás hablando. La interfaz no debe parecer un juguete infantil, porque es una herramienta de trabajo para profesionales. Tampoco debe parecer una consola de desarrollador, porque quienes la usan no son técnicos.",
+    "keyCharacteristics": [
+      "La estructura de mensajería conocida (barra lateral, conversación, composer) es invariante.",
+      "Superficies planas y claras. La profundidad se logra con tonos y líneas finas, no con sombras.",
+      "El color de cada avatar sirve para identificarlo, no para decorar.",
+      "Formas redondeadas y amables en todos los elementos.",
+      "Tipografía del sistema operativo: familiar y sin pretensiones."
+    ],
+    "rules": [
+      {
+        "name": "The Avatar Identity Rule",
+        "body": "El color de un avatar solo aparece donde identifica a ese avatar: su retrato, su borde de selección y el filete de sus respuestas. Nunca se usa en botones, fondos ni acciones generales.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Accent Rule",
+        "body": "El Azul Carlos es el único color de acción. La burbuja del usuario y Enviar siempre van en azul, sin importar qué avatar esté activo.",
+        "section": "colors"
+      },
+      {
+        "name": "The Familiar Voice Rule",
+        "body": "No se agregan fuentes web decorativas. Lo que hace cercana a la app es la familiaridad, no una tipografía de marca.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Room Rule",
+        "body": "Ningún elemento de la sala de chat proyecta sombra. La elevación queda solo para lo que interrumpe el flujo, como el modal.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do conserva la estructura de mensajería conocida (lista de avatares, conversación y composer) en cualquier pantalla nueva.",
+      "Do usa el color del avatar solo para identificarlo: retrato, borde activo y filete de 3 px en sus respuestas.",
+      "Do mantén el Azul Carlos como único color de acción, también en la burbuja del usuario.",
+      "Do separa los paneles con líneas de 1 px en Línea Suave sobre Niebla de Oficina, sin sombras.",
+      "Do redondea con la escala existente: 8 px en controles, 12 px en burbujas y filas, 16 px en diálogos.",
+      "Do usa las variables de `:root` para todo color; no escribas hex sueltos en el CSS.",
+      "Do comprueba el contraste de cualquier color nuevo: 4.5:1 para texto y 3:1 para bordes de controles."
+    ],
+    "donts": [
+      "Don't hagas que la interfaz parezca un juguete infantil: nada de colores saturados de fondo, ilustraciones recargadas ni tipografías caricaturescas.",
+      "Don't la conviertas en una consola de desarrollador: nada de temas oscuros técnicos, tipografía monoespaciada fuera del código ni jerga en la interfaz.",
+      "Don't apliques sombras a paneles, burbujas o filas. La única elevación es la del modal.",
+      "Don't agregues fuentes web: la tipografía es la del sistema operativo."
+    ]
+  }
+}
